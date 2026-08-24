@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Varpa</title>
+  <meta name="description" content="I find where the hours go, build the thing that does that work, and hand it over documented. Fixed scope, fixed price.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://varpa.dev/">
+  <meta property="og:title" content="Varpa">
+  <meta property="og:description" content="I find where the hours go, build the thing that does that work, and hand it over documented. Fixed scope, fixed price.">
+  <meta name="theme-color" content="#e8eaea" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#131617" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://varpa.dev/">
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cstyle%3Eellipse%7Bfill:%233d6b52%7D@media(prefers-color-scheme:dark)%7Bellipse%7Bfill:%237fb897%7D%7D%3C/style%3E%3Cellipse cx='16' cy='16' rx='14' ry='5.5' transform='rotate(-15 16 16)'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <style>
+    :root {
+      --ground: #e8eaea;
+      --ink: #171b1c;
+      --body: #3d4648;
+      --muted: #6d7678;
+      --accent: #3d6b52;
+      --accent-soft: rgba(61, 107, 82, .13);
+
+      --display: "Archivo", "Helvetica Neue", Helvetica, Arial, sans-serif;
+      --black: "Archivo Black", "Archivo", "Helvetica Neue", Helvetica, Arial, sans-serif;
+      --mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+      --mark-w: clamp(16rem, 62vw, 28rem);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --ground: #131617;
+        --ink: #e9ebeb;
+        --body: #aeb6b7;
+        --muted: #7b8486;
+        --accent: #7fb897;
+        --accent-soft: rgba(127, 184, 151, .14);
+      }
+    }
+
+    :root[data-theme="dark"] {
+      --ground: #131617;
+      --ink: #e9ebeb;
+      --body: #aeb6b7;
+      --muted: #7b8486;
+      --accent: #7fb897;
+      --accent-soft: rgba(127, 184, 151, .14);
+    }
+
+    :root[data-theme="light"] {
+      --ground: #e8eaea;
+      --ink: #171b1c;
+      --body: #3d4648;
+      --muted: #6d7678;
+      --accent: #3d6b52;
+      --accent-soft: rgba(61, 107, 82, .13);
+    }
+
+    * {
+      box-sizing: border-box
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%
+    }
+
+    body {
+      margin: 0;
+      min-height: 100svh;
+      background: var(--ground);
+      color: var(--body);
+      font-family: var(--display);
+      font-size: 1rem;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      display: flex;
+      flex-direction: column;
+    }
+
+    ::selection {
+      background: var(--accent-soft);
+      color: var(--ink)
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 4px;
+      border-radius: 2px
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      align-items: center;
+      text-align: center;
+      gap: 2.25rem;
+      width: 100%;
+      max-width: 40rem;
+      margin: 0 auto;
+      padding: clamp(4.5rem, 18vh, 8.5rem) 1.5rem 2.5rem;
+    }
+
+    .mark {
+      width: var(--mark-w);
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .mark .rings {
+      fill: none;
+      stroke: var(--accent);
+      stroke-width: 1.45;
+      vector-effect: non-scaling-stroke;
+    }
+
+    .mark .wm-type {
+      font-family: var(--black);
+      font-weight: 900;
+      font-size: 46px;
+      letter-spacing: -.005em;
+    }
+
+    .mark .wm-ink {
+      fill: var(--ink)
+    }
+
+    .lockup {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: .7rem;
+      width: 100%;
+    }
+
+    .expansion {
+      font-family: var(--display);
+      font-weight: 500;
+      font-size: clamp(.8125rem, 2.1vw, .9375rem);
+      letter-spacing: .01em;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    .line {
+      margin: 0;
+      max-width: 28rem;
+      font-size: clamp(1.0625rem, 2.5vw, 1.25rem);
+      line-height: 1.55;
+      text-wrap: pretty;
+    }
+
+    .line strong {
+      color: var(--ink);
+      font-weight: 600;
+      display: inline;
+    }
+
+    .contact {
+      display: flex;
+      flex-direction: column;
+      gap: .35rem;
+      align-items: center;
+      margin-top: .25rem;
+    }
+
+    .contact .cap {
+      font-family: var(--mono);
+      font-size: .6875rem;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .email {
+      font-family: var(--mono);
+      font-weight: 500;
+      font-size: clamp(1rem, 3.4vw, 1.25rem);
+      color: var(--accent);
+      border-bottom: 1px solid var(--accent);
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      padding: .35rem 0 .2rem;
+      transition: color .15s ease, border-color .15s ease;
+      overflow-wrap: anywhere;
+    }
+
+    .email:hover {
+      color: var(--ink);
+      border-color: var(--ink)
+    }
+
+    footer {
+      width: 100%;
+      margin: 0 auto;
+      padding: 0 1.5rem 1.75rem;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+      font-family: var(--mono);
+      font-size: .6875rem;
+      letter-spacing: .06em;
+      color: var(--muted);
+    }
+
+    .theme {
+      display: inline-flex;
+      gap: .15rem;
+      align-items: center;
+    }
+
+    .theme button {
+      appearance: none;
+      background: none;
+      border: 0;
+      color: var(--muted);
+      font: inherit;
+      letter-spacing: inherit;
+      padding: .45rem .4rem;
+      min-height: 44px;
+      cursor: pointer;
+    }
+
+    .theme button[aria-pressed="true"] {
+      color: var(--ink);
+    }
+
+    .theme button:hover {
+      color: var(--ink);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        transition: none !important;
+        animation: none !important
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <main>
+    <div class="lockup">
+      <svg class="mark" viewBox="0 0 220 100" role="img" aria-label="Varpa">
+        <defs>
+          <mask id="varpa-knockout" maskUnits="userSpaceOnUse" x="0" y="0" width="220" height="100">
+            <rect x="0" y="0" width="220" height="100" fill="#fff" />
+            <rect x="17" y="26" width="186" height="48" fill="#000" />
+          </mask>
+        </defs>
+        <ellipse class="rings" cx="110" cy="50" rx="107" ry="46.5" />
+        <g class="rings" mask="url(#varpa-knockout)">
+          <ellipse cx="110" cy="50" rx="91" ry="39.5" />
+          <ellipse cx="110" cy="50" rx="75" ry="32.5" />
+          <ellipse cx="110" cy="50" rx="59" ry="25.5" />
+        </g>
+        <text class="wm-type wm-ink" x="110" y="50" text-anchor="middle" dominant-baseline="central" textLength="172"
+          lengthAdjust="spacing">VARPA</text>
+      </svg>
+      <p class="expansion">Independent AI practice</p>
+    </div>
+
+    <p class="line">I find where the hours go, build the thing that does that work, and hand it over documented.
+      <strong>Fixed scope, fixed price.</strong></p>
+
+    <div class="contact">
+      <span class="cap">Write</span>
+      <a class="email" href="mailto:hello@varpa.dev?subject=A%20workflow">hello@varpa.dev</a>
+    </div>
+  </main>
+
+  <footer>
+    <span>Varpa LLC</span>
+    <span class="theme" role="group" aria-label="Color theme">
+      <button type="button" data-theme-set="light">Light</button>
+      <button type="button" data-theme-set="dark">Dark</button>
+      <button type="button" data-theme-set="system">System</button>
+    </span>
+  </footer>
+
+  <script>
+    (function () {
+      var KEY = "varpa-theme";
+      var root = document.documentElement;
+      var buttons = document.querySelectorAll("[data-theme-set]");
+
+      function apply(mode) {
+        if (mode === "light" || mode === "dark") {
+          root.setAttribute("data-theme", mode);
+        } else {
+          root.removeAttribute("data-theme");
+          mode = "system";
+        }
+        buttons.forEach(function (btn) {
+          btn.setAttribute("aria-pressed", btn.getAttribute("data-theme-set") === mode ? "true" : "false");
+        });
+      }
+
+      var saved = null;
+      try { saved = localStorage.getItem(KEY); } catch (e) { }
+      apply(saved === "light" || saved === "dark" ? saved : "system");
+
+      buttons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var mode = btn.getAttribute("data-theme-set");
+          try {
+            if (mode === "system") localStorage.removeItem(KEY);
+            else localStorage.setItem(KEY, mode);
+          } catch (e) { }
+          apply(mode);
+        });
+      });
+    })();
+  </script>
+
+</body>
+
+</html>
