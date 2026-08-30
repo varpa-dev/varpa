@@ -1,24 +1,21 @@
 <!doctype html>
 <html lang="en">
-
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Varpa</title>
-  <meta name="description" content="I find where the hours go, build the thing that does that work, and hand it over documented. Fixed scope, fixed price.">
+  <meta name="description" content="You already know which parts of your week take too long. I automate them and get out of the way. Fixed scope, fixed price.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://varpa.dev/">
   <meta property="og:title" content="Varpa">
-  <meta property="og:description" content="I find where the hours go, build the thing that does that work, and hand it over documented. Fixed scope, fixed price.">
+  <meta property="og:description" content="You already know which parts of your week take too long. I automate them and get out of the way. Fixed scope, fixed price.">
   <meta name="theme-color" content="#e8eaea" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#131617" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://varpa.dev/">
-  <link rel="icon"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cstyle%3Eellipse%7Bfill:%233d6b52%7D@media(prefers-color-scheme:dark)%7Bellipse%7Bfill:%237fb897%7D%7D%3C/style%3E%3Cellipse cx='16' cy='16' rx='14' ry='5.5' transform='rotate(-15 16 16)'/%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cstyle%3Eellipse%7Bfill:%233d6b52%7D@media(prefers-color-scheme:dark)%7Bellipse%7Bfill:%237fb897%7D%7D%3C/style%3E%3Cellipse cx='16' cy='16' rx='14' ry='5.5' transform='rotate(-15 16 16)'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet"
-    href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
   <style>
     :root {
       --ground: #e8eaea;
@@ -168,7 +165,10 @@
     .line strong {
       color: var(--ink);
       font-weight: 600;
-      display: inline;
+      /* Own line at every width. Left inline it split mid-phrase
+         around 560-768px ("Fixed scope, fixed / price."). */
+      display: block;
+      margin-top: .45rem;
     }
 
     .contact {
@@ -263,23 +263,28 @@
       <svg class="mark" viewBox="0 0 220 100" role="img" aria-label="Varpa">
         <defs>
           <mask id="varpa-knockout" maskUnits="userSpaceOnUse" x="0" y="0" width="220" height="100">
-            <rect x="0" y="0" width="220" height="100" fill="#fff" />
-            <rect x="17" y="26" width="186" height="48" fill="#000" />
+            <rect x="0" y="0" width="220" height="100" fill="#fff"></rect>
+            <rect x="17" y="26" width="186" height="48" fill="#000"></rect>
           </mask>
         </defs>
-        <ellipse class="rings" cx="110" cy="50" rx="107" ry="46.5" />
+        <ellipse class="rings" cx="110" cy="50" rx="107" ry="46.5"></ellipse>
         <g class="rings" mask="url(#varpa-knockout)">
-          <ellipse cx="110" cy="50" rx="91" ry="39.5" />
-          <ellipse cx="110" cy="50" rx="75" ry="32.5" />
-          <ellipse cx="110" cy="50" rx="59" ry="25.5" />
+          <ellipse cx="110" cy="50" rx="91" ry="39.5"></ellipse>
+          <ellipse cx="110" cy="50" rx="75" ry="32.5"></ellipse>
+          <ellipse cx="110" cy="50" rx="59" ry="25.5"></ellipse>
         </g>
-        <text class="wm-type wm-ink" x="110" y="50" text-anchor="middle" dominant-baseline="central" textLength="172"
-          lengthAdjust="spacing">VARPA</text>
+        <!-- Per-pair kerning. Archivo Black sets V-A wide (two opposing diagonals)
+             while A-R and R-P fuse at the baseline. dx tucks the A under the V and
+             opens the fused pairs so all four gaps read evenly. Values are viewBox
+             units and shift every following glyph, so they accumulate.
+             textLength was removed: it renormalises total width and would undo this. -->
+        <text class="wm-type wm-ink" x="110" y="50" text-anchor="middle" dominant-baseline="central"
+          dx="0 -2.5 2 2 0.5">VARPA</text>
       </svg>
-      <p class="expansion">Independent AI practice</p>
+      <p class="expansion">AI implementation practice</p>
     </div>
 
-    <p class="line">I find where the hours go, build the thing that does that work, and hand it over documented.
+    <p class="line">You already know which parts of your week take too long. I automate them and get out of the way.
       <strong>Fixed scope, fixed price.</strong></p>
 
     <div class="contact">
@@ -291,9 +296,9 @@
   <footer>
     <span>Varpa LLC</span>
     <span class="theme" role="group" aria-label="Color theme">
-      <button type="button" data-theme-set="light">Light</button>
-      <button type="button" data-theme-set="dark">Dark</button>
-      <button type="button" data-theme-set="system">System</button>
+      <button type="button" data-theme-set="light" aria-pressed="false">Light</button>
+      <button type="button" data-theme-set="dark" aria-pressed="false">Dark</button>
+      <button type="button" data-theme-set="system" aria-pressed="true">System</button>
     </span>
   </footer>
 
@@ -333,5 +338,4 @@
   </script>
 
 </body>
-
 </html>
