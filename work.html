@@ -9,21 +9,152 @@
   <meta property="og:url" content="https://varpa.dev/work">
   <meta property="og:title" content="Work · Varpa">
   <meta property="og:description" content="Small apps built for my own work. Each does one job, and says plainly what it doesn't know.">
+  <meta property="og:site_name" content="Varpa">
+  <meta property="og:image" content="https://varpa.dev/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The Varpa logo above the line: Custom applications &amp; AI implementation practice.">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#e8eaea" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#131617" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://varpa.dev/work">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cstyle%3Eellipse%7Bfill:%233d6b52%7D@media(prefers-color-scheme:dark)%7Bellipse%7Bfill:%237fb897%7D%7D%3C/style%3E%3Cellipse cx='16' cy='16' rx='14' ry='5.5' transform='rotate(-15 16 16)'/%3E%3C/svg%3E">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/fonts/archivo-black-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
   <style>
+    /* Fonts are served from varpa.dev, Latin and extended Latin only, under
+       the SIL Open Font License (texts in /fonts). Archivo Black draws the
+       wordmark, so it blocks briefly rather than flash a fallback in its place;
+       the others swap. */
+    /* Archivo 400, latin-ext */
+    @font-face {
+      font-family: "Archivo";
+      font-style: normal;
+      font-weight: 400;
+      font-display: swap;
+      src: url(/fonts/archivo-latin-ext.woff2) format("woff2");
+      unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+    }
+
+    /* Archivo 400, latin */
+    @font-face {
+      font-family: "Archivo";
+      font-style: normal;
+      font-weight: 400;
+      font-display: swap;
+      src: url(/fonts/archivo-latin.woff2) format("woff2");
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+
+    /* Archivo 500, latin-ext */
+    @font-face {
+      font-family: "Archivo";
+      font-style: normal;
+      font-weight: 500;
+      font-display: swap;
+      src: url(/fonts/archivo-latin-ext.woff2) format("woff2");
+      unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+    }
+
+    /* Archivo 500, latin */
+    @font-face {
+      font-family: "Archivo";
+      font-style: normal;
+      font-weight: 500;
+      font-display: swap;
+      src: url(/fonts/archivo-latin.woff2) format("woff2");
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+
+    /* Archivo 600, latin-ext */
+    @font-face {
+      font-family: "Archivo";
+      font-style: normal;
+      font-weight: 600;
+      font-display: swap;
+      src: url(/fonts/archivo-latin-ext.woff2) format("woff2");
+      unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+    }
+
+    /* Archivo 600, latin */
+    @font-face {
+      font-family: "Archivo";
+      font-style: normal;
+      font-weight: 600;
+      font-display: swap;
+      src: url(/fonts/archivo-latin.woff2) format("woff2");
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+
+    /* Archivo Black 400, latin-ext */
+    @font-face {
+      font-family: "Archivo Black";
+      font-style: normal;
+      font-weight: 400;
+      font-display: block;
+      src: url(/fonts/archivo-black-latin-ext.woff2) format("woff2");
+      unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+    }
+
+    /* Archivo Black 400, latin */
+    @font-face {
+      font-family: "Archivo Black";
+      font-style: normal;
+      font-weight: 400;
+      font-display: block;
+      src: url(/fonts/archivo-black-latin.woff2) format("woff2");
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+
+    /* IBM Plex Mono 400, latin-ext */
+    @font-face {
+      font-family: "IBM Plex Mono";
+      font-style: normal;
+      font-weight: 400;
+      font-display: swap;
+      src: url(/fonts/ibm-plex-mono-400-latin-ext.woff2) format("woff2");
+      unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+    }
+
+    /* IBM Plex Mono 400, latin */
+    @font-face {
+      font-family: "IBM Plex Mono";
+      font-style: normal;
+      font-weight: 400;
+      font-display: swap;
+      src: url(/fonts/ibm-plex-mono-400-latin.woff2) format("woff2");
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+
+    /* IBM Plex Mono 500, latin-ext */
+    @font-face {
+      font-family: "IBM Plex Mono";
+      font-style: normal;
+      font-weight: 500;
+      font-display: swap;
+      src: url(/fonts/ibm-plex-mono-500-latin-ext.woff2) format("woff2");
+      unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+    }
+
+    /* IBM Plex Mono 500, latin */
+    @font-face {
+      font-family: "IBM Plex Mono";
+      font-style: normal;
+      font-weight: 500;
+      font-display: swap;
+      src: url(/fonts/ibm-plex-mono-500-latin.woff2) format("woff2");
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+
     /* Same tokens as index.html. Keep the two in step by hand: the site is
        two self-contained files on purpose, with no build step. */
     :root {
       --ground: #e8eaea;
       --ink: #171b1c;
       --body: #3d4648;
-      --muted: #6d7678;
+      --muted: #5f6769;
       --accent: #3d6b52;
       --accent-soft: rgba(61, 107, 82, .13);
 
@@ -58,7 +189,7 @@
       --ground: #e8eaea;
       --ink: #171b1c;
       --body: #3d4648;
-      --muted: #6d7678;
+      --muted: #5f6769;
       --accent: #3d6b52;
       --accent-soft: rgba(61, 107, 82, .13);
     }
@@ -222,6 +353,11 @@
       color: var(--muted);
     }
 
+    .apps .aside {
+      margin-top: .45rem;
+      font-size: .8125rem;
+    }
+
     /* Screenshots are 2x for a 32rem column, and keep the window's own shadow:
        it is what separates a light panel from the light page. Each one links
        to itself, so a phone can open it full size and zoom in. */
@@ -374,7 +510,7 @@
         <p>Shows the time between flights and how sure each number is, and never claims you'll make it.</p>
         <a class="shot-link phone" href="/img/layover.png">
           <img class="shot phone" src="/img/layover.png" width="512" height="1113" loading="lazy" decoding="async"
-               alt="Layover on an iPhone, tracking a made-up trip from Denver to Porto by way of Newark and Lisbon. The traveller is in the air to Lisbon with 52 minutes to connect there, against a range of 45 to 90 minutes. A note says the figure counts clock time only, not deplaning or re-screening, and that the connection is 28 minutes tighter than when first measured.">
+               alt="Layover on an iPhone, tracking a made-up trip from Denver to Porto by way of Newark and Lisbon. The traveler is in the air to Lisbon with 52 minutes to connect there, against a range of 45 to 90 minutes. A note says the figure counts clock time only, not deplaning or re-screening, and that the connection is 28 minutes tighter than when first measured.">
         </a>
       </li>
       <li>
@@ -395,6 +531,7 @@
         <div class="head"><h2>Claude Usage</h2><span class="where">Mac menu bar</span></div>
         <p>Shows how much of a Claude plan's 5-hour and weekly limits is used.</p>
         <p>Reads the figures the Claude app already keeps rather than estimating, and marks a stale reading as a minimum.</p>
+        <p class="aside">Not affiliated with or endorsed by Anthropic.</p>
       </li>
       <li>
         <div class="head"><h2>QuickThoughts</h2><span class="where">Mac menu bar</span></div>
