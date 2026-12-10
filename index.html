@@ -221,6 +221,17 @@
       color: var(--muted);
     }
 
+    footer a {
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      padding: 0 .4rem;
+    }
+
+    footer a:hover {
+      color: var(--ink);
+    }
+
     .theme {
       display: inline-flex;
       gap: .15rem;
@@ -295,6 +306,7 @@
 
   <footer>
     <span>Varpa LLC</span>
+    <a href="/work">Work</a>
     <span class="theme" role="group" aria-label="Color theme">
       <button type="button" data-theme-set="light" aria-pressed="false">Light</button>
       <button type="button" data-theme-set="dark" aria-pressed="false">Dark</button>
