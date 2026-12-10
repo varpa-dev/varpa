@@ -222,6 +222,36 @@
       color: var(--muted);
     }
 
+    /* Screenshots are 2x for a 32rem column, and keep the window's own shadow:
+       it is what separates a light panel from the light page. Each one links
+       to itself, so a phone can open it full size and zoom in. */
+    .apps .shot-link {
+      display: block;
+      margin-top: .5rem;
+      cursor: zoom-in;
+    }
+
+    .apps .shot {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    /* A simulator screenshot has square corners and no shadow, so the page
+       supplies both, sized like a phone held next to the text. The link takes
+       the same size and corners, so only the phone is clickable and the focus
+       ring follows its outline. */
+    .apps .shot-link.phone {
+      width: min(100%, 16rem);
+      margin: 1.25rem auto .5rem;
+      border-radius: 2.25rem;
+    }
+
+    .apps .shot.phone {
+      border-radius: 2.25rem;
+      box-shadow: 0 0 0 1px rgba(0, 0, 0, .08), 0 12px 32px rgba(0, 0, 0, .22);
+    }
+
     .contact {
       display: flex;
       flex-direction: column;
@@ -342,11 +372,19 @@
         <div class="head"><h2>Layover</h2><span class="where">iPhone · Mac</span></div>
         <p>Tracks the connections on a multi-leg trip from live flight data.</p>
         <p>Shows the time between flights and how sure each number is, and never claims you'll make it.</p>
+        <a class="shot-link phone" href="/img/layover.png">
+          <img class="shot phone" src="/img/layover.png" width="512" height="1113" loading="lazy" decoding="async"
+               alt="Layover on an iPhone, tracking a made-up trip from Denver to Porto by way of Newark and Lisbon. The traveller is in the air to Lisbon with 52 minutes to connect there, against a range of 45 to 90 minutes. A note says the figure counts clock time only, not deplaning or re-screening, and that the connection is 28 minutes tighter than when first measured.">
+        </a>
       </li>
       <li>
         <div class="head"><h2>Earshot</h2><span class="where">Mac</span></div>
         <p>Edits audio and transcribes it on the Mac. Nothing is uploaded.</p>
         <p>Every line of the transcript carries a timestamp; click one to hear that moment.</p>
+        <a class="shot-link" href="/img/earshot.png">
+          <img class="shot" src="/img/earshot.png" width="1024" height="732" loading="lazy" decoding="async"
+               alt="Earshot with a 20-second clip of spoken notes open: the waveform on top, and below it a five-line transcript with a timestamp on each line. The second line is selected, and its stretch of audio is highlighted on the waveform.">
+        </a>
       </li>
       <li>
         <div class="head"><h2>Attic</h2><span class="where">Mac</span></div>
@@ -362,6 +400,10 @@
         <div class="head"><h2>QuickThoughts</h2><span class="where">Mac menu bar</span></div>
         <p>Catches an idea from any app with one keystroke, then gets out of the way.</p>
         <p>No account and no network: everything stays in one file on your Mac.</p>
+        <a class="shot-link" href="/img/quickthoughts.png">
+          <img class="shot" src="/img/quickthoughts.png" width="1024" height="422" loading="lazy" decoding="async"
+               alt="The QuickThoughts capture panel, with an idea typed in: Turn the Friday status email into a two-line summary.">
+        </a>
       </li>
     </ul>
 
