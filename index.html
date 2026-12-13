@@ -460,6 +460,17 @@
       var root = document.documentElement;
       var buttons = document.querySelectorAll("[data-theme-set]");
 
+      // The browser bar (Safari's tab bar, the strip behind an iPhone's clock)
+      // is coloured by the two theme-color tags, which follow the system
+      // setting. A theme picked by hand gives both tags its own colour, so the
+      // bar matches the page; System puts each tag's colour back.
+      var bars = Array.prototype.slice.call(document.querySelectorAll('meta[name="theme-color"]'));
+      var ownColour = bars.map(function (m) { return m.getAttribute("content"); });
+      var barColour = {};
+      bars.forEach(function (m, i) {
+        barColour[/dark/.test(m.getAttribute("media")) ? "dark" : "light"] = ownColour[i];
+      });
+
       function apply(mode) {
         if (mode === "light" || mode === "dark") {
           root.setAttribute("data-theme", mode);
@@ -469,6 +480,9 @@
         }
         buttons.forEach(function (btn) {
           btn.setAttribute("aria-pressed", btn.getAttribute("data-theme-set") === mode ? "true" : "false");
+        });
+        bars.forEach(function (m, i) {
+          m.setAttribute("content", mode === "system" ? ownColour[i] : barColour[mode]);
         });
       }
 
