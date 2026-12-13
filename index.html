@@ -21,6 +21,34 @@
   <link rel="icon" href="/favicon.ico" sizes="32x32">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <!-- For search engines: the site's name (Google shows it above results) and
+       the business behind it, with the logo at /img/logo.png. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://varpa.dev/#website",
+        "name": "Varpa",
+        "url": "https://varpa.dev/",
+        "publisher": {
+          "@id": "https://varpa.dev/#organization"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://varpa.dev/#organization",
+        "name": "Varpa",
+        "legalName": "Varpa LLC",
+        "url": "https://varpa.dev/",
+        "logo": "https://varpa.dev/img/logo.png",
+        "email": "hello@varpa.dev",
+        "description": "Custom applications & AI implementation practice"
+      }
+    ]
+  }
+  </script>
   <link rel="preload" href="/fonts/archivo-black-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
   <style>
