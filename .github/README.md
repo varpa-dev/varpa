@@ -7,6 +7,7 @@ There is no build step. Each page is one HTML file with its styles inline:
 
 - `index.html`: the home page
 - `work.html`: the Work page, at varpa.dev/work
+- `sprint.html`: the Workflow Sprint page, at varpa.dev/sprint
 - `img/`: the screenshots, the logo and the link-preview image
 - `fonts/`: Archivo, Archivo Black and IBM Plex Mono, served from varpa.dev
 - `favicon.svg`, `favicon.ico`, `apple-touch-icon.png`: the icons
