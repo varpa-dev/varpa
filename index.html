@@ -3,18 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Varpa · Custom applications &amp; AI implementation</title>
-  <meta name="description" content="You already know which parts of your week take too long. I automate them and get out of the way. Fixed scope, fixed price.">
+  <title>Varpa · Small-business money tools, custom apps &amp; AI</title>
+  <meta name="description" content="Simple money tools for LLCs and side businesses, plus custom apps and AI automation at a fixed scope and fixed price. Spreadsheet kits, receipt logs, and more from Varpa LLC.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://varpa.dev/">
-  <meta property="og:title" content="Varpa · Custom applications &amp; AI implementation">
-  <meta property="og:description" content="You already know which parts of your week take too long. I automate them and get out of the way. Fixed scope, fixed price.">
+  <meta property="og:title" content="Varpa · Small-business money tools, custom apps &amp; AI">
+  <meta property="og:description" content="Simple money tools for LLCs and side businesses, plus custom apps and AI automation at a fixed scope and fixed price. Spreadsheet kits, receipt logs, and more from Varpa LLC.">
   <meta property="og:site_name" content="Varpa">
   <meta property="og:image" content="https://varpa.dev/img/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="The Varpa logo above the line: Custom applications &amp; AI implementation practice.">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@varpadev">
   <meta name="theme-color" content="#e8eaea" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#131617" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://varpa.dev/">
@@ -39,12 +40,16 @@
       {
         "@type": "Organization",
         "@id": "https://varpa.dev/#organization",
-        "name": "Varpa",
+        "name": "Varpa LLC",
         "legalName": "Varpa LLC",
         "url": "https://varpa.dev/",
         "logo": "https://varpa.dev/img/logo.png",
         "email": "hello@varpa.dev",
-        "description": "Custom applications & AI implementation practice"
+        "description": "Small-business money tools, custom apps, and AI automation.",
+        "sameAs": [
+          "https://x.com/varpadev",
+          "https://varpa.gumroad.com"
+        ]
       }
     ]
   }
@@ -257,6 +262,37 @@
       border-radius: 2px
     }
 
+    .site-nav {
+      width: 100%;
+      padding: .85rem 1.25rem 0;
+      display: flex;
+      justify-content: center;
+    }
+
+    .site-nav nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 0 .15rem;
+      font-family: var(--mono);
+      font-size: .6875rem;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    .site-nav a {
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      padding: 0 .55rem;
+      color: var(--muted);
+    }
+
+    .site-nav a:hover {
+      color: var(--ink);
+    }
+
     main {
       flex: 1;
       display: flex;
@@ -266,9 +302,9 @@
       text-align: center;
       gap: 2.25rem;
       width: 100%;
-      max-width: 40rem;
+      max-width: 52rem;
       margin: 0 auto;
-      padding: clamp(4.5rem, 18vh, 8.5rem) 1.5rem 2.5rem;
+      padding: clamp(2.25rem, 8vh, 4.5rem) 1.5rem 2.5rem;
     }
 
     /* The mark is the page's heading. The h1 carries the size and none of a
@@ -322,64 +358,220 @@
 
     .line {
       margin: 0;
-      max-width: 28rem;
+      max-width: 32rem;
       font-size: clamp(1.0625rem, 2.5vw, 1.25rem);
       line-height: 1.55;
       text-wrap: pretty;
+      color: var(--ink);
+      font-weight: 500;
     }
 
     .line strong {
       color: var(--ink);
       font-weight: 600;
-      /* Own line at every width. Left inline it split mid-phrase
-         around 560-768px ("Fixed scope, fixed / price."). */
       display: block;
       margin-top: .45rem;
+    }
+
+    .cap {
+      font-family: var(--mono);
+      font-weight: 400;
+      font-size: .6875rem;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    .section {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .section-lead {
+      margin: 0;
+      max-width: 34rem;
+      text-wrap: pretty;
+    }
+
+    .cards {
+      list-style: none;
+      margin: .5rem 0 0;
+      padding: 0;
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.15rem;
+      text-align: left;
+    }
+
+    @media (max-width: 40rem) {
+      .cards {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .card {
+      display: flex;
+      flex-direction: column;
+      background: transparent;
+      border: 1px solid var(--accent-soft);
+      min-width: 0;
+    }
+
+    .card a.card-link {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      color: inherit;
+    }
+
+    .card img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1;
+      object-fit: cover;
+      background: #dfe3e3;
+    }
+
+    .card-body {
+      display: flex;
+      flex-direction: column;
+      gap: .35rem;
+      padding: .95rem 1rem 1.1rem;
+      flex: 1;
+    }
+
+    .card h3 {
+      margin: 0;
+      font-size: 1.0625rem;
+      font-weight: 600;
+      color: var(--ink);
+      letter-spacing: .005em;
+      line-height: 1.35;
+    }
+
+    .card .meta {
+      margin: 0;
+      font-family: var(--mono);
+      font-size: .75rem;
+      letter-spacing: .04em;
+      color: var(--muted);
+    }
+
+    .card .price {
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    .card .go {
+      margin-top: auto;
+      padding-top: .45rem;
+      font-family: var(--mono);
+      font-size: .75rem;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .card a.card-link:hover h3,
+    .card a.card-link:hover .go {
+      color: var(--ink);
+    }
+
+    .badge {
+      display: inline-flex;
+      align-self: flex-start;
+      margin-top: .2rem;
+      padding: .2rem .5rem;
+      border: 1px solid var(--accent);
+      color: var(--accent);
+      font-family: var(--mono);
+      font-size: .6875rem;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    .shop-row,
+    .order-help {
+      margin: 0;
+      max-width: 34rem;
+    }
+
+    .shop-link,
+    .text-link {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: .22em;
+      text-decoration-thickness: 1px;
+    }
+
+    .shop-link {
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      padding: .2rem 0;
+    }
+
+    .shop-link:hover,
+    .text-link:hover {
+      color: var(--ink);
+    }
+
+    .order-help {
+      font-size: .9375rem;
+    }
+
+    .about p {
+      margin: 0;
+      max-width: 34rem;
+      text-wrap: pretty;
+    }
+
+    .about p + p {
+      margin-top: .15rem;
     }
 
     .contact {
       display: flex;
       flex-direction: column;
-      gap: .35rem;
+      gap: .7rem;
       align-items: center;
       margin-top: .25rem;
     }
 
-    .contact .cap {
-      font-family: var(--mono);
-      font-size: .6875rem;
-      letter-spacing: .14em;
-      text-transform: uppercase;
-      color: var(--muted);
-    }
-
-    .email {
-      font-family: var(--mono);
-      font-weight: 500;
-      font-size: clamp(1rem, 3.4vw, 1.25rem);
-      color: var(--accent);
-      border-bottom: 1px solid var(--accent);
-      min-height: 44px;
+    .cta {
       display: inline-flex;
       align-items: center;
-      padding: .35rem 0 .2rem;
-      transition: color .15s ease, border-color .15s ease;
-      overflow-wrap: anywhere;
+      justify-content: center;
+      min-height: 44px;
+      padding: .7rem 1.15rem;
+      background: var(--accent);
+      color: var(--ground);
+      font-weight: 600;
+      font-size: .975rem;
+      line-height: 1.3;
+      text-align: center;
+      border-radius: 2px;
+      max-width: 100%;
     }
 
-    .email:hover {
-      color: var(--ink);
-      border-color: var(--ink)
+    .cta:hover {
+      filter: brightness(1.08);
     }
 
     footer {
       width: 100%;
       margin: 0 auto;
-      padding: 0 1.5rem 1.75rem;
+      padding: .25rem 1.25rem 1.5rem;
       display: flex;
       justify-content: center;
       align-items: center;
-      gap: 1rem;
+      gap: .1rem .7rem;
       flex-wrap: wrap;
       font-family: var(--mono);
       font-size: .6875rem;
@@ -435,6 +627,15 @@
 
 <body>
 
+  <header class="site-nav">
+    <nav aria-label="Primary">
+      <a href="/#products">Products</a>
+      <a href="/work">Work</a>
+      <a href="/#contact">Contact</a>
+      <a href="https://x.com/varpadev">X</a>
+    </nav>
+  </header>
+
   <main>
     <div class="lockup">
       <h1 class="brand">
@@ -460,20 +661,87 @@
           dx="0 -2.5 2 2 0.5">VARPA</text>
       </svg>
       </h1>
-      <p class="expansion">Custom applications & AI implementation practice</p>
+      <p class="expansion">Money tools, custom apps, and AI automation</p>
     </div>
 
-    <p class="line">You already know which parts of your week take too long. I automate them and get out of the way.
+    <p class="line">Simple money tools and custom software for small businesses.
       <strong>Fixed scope, fixed price.</strong></p>
 
-    <div class="contact">
-      <span class="cap">Write</span>
-      <a class="email" href="mailto:hello@varpa.dev?subject=A%20workflow">hello@varpa.dev</a>
-    </div>
+    <section class="section" id="products" aria-labelledby="products-heading">
+      <h2 class="cap" id="products-heading">Products</h2>
+      <p class="section-lead">Spreadsheet kits for Excel and Google Sheets, and offline web apps that run in your browser.</p>
+      <ul class="cards">
+        <li class="card">
+          <a class="card-link" href="https://varpa.gumroad.com/l/azunme">
+            <img src="/img/products/llc-bookkeeping-starter-kit.webp" width="800" height="800" decoding="async"
+                 alt="Cover for the LLC Bookkeeping Starter Kit: Excel and Google Sheets badge, product title, and sample monthly income versus expenses chart beside a ledger.">
+            <div class="card-body">
+              <h3>LLC Bookkeeping Starter Kit</h3>
+              <p class="meta"><span class="price">$19</span> · Excel and Google Sheets</p>
+              <span class="go">View on Gumroad</span>
+            </div>
+          </a>
+        </li>
+        <li class="card">
+          <a class="card-link" href="https://varpa.gumroad.com/l/wpuku">
+            <img src="/img/products/receipt-mileage-log.webp" width="800" height="800" loading="lazy" decoding="async"
+                 alt="Cover for the Receipt and Mileage Log: Excel and Google Sheets badge, product title, and sample vendor expense and mileage tables.">
+            <div class="card-body">
+              <h3>Receipt &amp; Mileage Log</h3>
+              <p class="meta"><span class="price">$9</span> · Excel and Google Sheets</p>
+              <span class="go">View on Gumroad</span>
+            </div>
+          </a>
+        </li>
+        <!-- Coming soon: no product link yet. When the Quarterly Tax Set-Aside
+             Calculator is live on Gumroad, wrap this card in
+             <a class="card-link" href="PRODUCT_URL"> like the kits above,
+             add a "View on Gumroad" line, and remove the Coming Jan 8 badge. -->
+        <li class="card">
+          <img src="/img/products/quarterly-tax-set-aside-calculator.webp" width="800" height="800" loading="lazy" decoding="async"
+               alt="Cover for the Quarterly Tax Set-Aside Calculator: offline web app badge, product title, and a sample set-aside estimate of 24.1 percent.">
+          <div class="card-body">
+            <h3>Quarterly Tax Set-Aside Calculator</h3>
+            <p class="meta"><span class="price">$12</span> · Offline web app</p>
+            <span class="badge">Coming Jan 8</span>
+          </div>
+        </li>
+        <!-- Coming soon: no product link yet. When the Side Business Cash-Flow
+             Dashboard is live on Gumroad, wrap this card in
+             <a class="card-link" href="PRODUCT_URL"> like the kits above,
+             add a "View on Gumroad" line, and remove the Coming Jan 15 badge. -->
+        <li class="card">
+          <img src="/img/products/side-business-cash-flow-dashboard.webp" width="800" height="800" loading="lazy" decoding="async"
+               alt="Cover for the Side Business Cash-Flow Dashboard: offline web app badge, product title, and sample monthly income versus expenses charts.">
+          <div class="card-body">
+            <h3>Side Business Cash-Flow Dashboard</h3>
+            <p class="meta"><span class="price">$24</span> · Offline web app</p>
+            <span class="badge">Coming Jan 15</span>
+          </div>
+        </li>
+      </ul>
+      <p class="order-help">Need help with an order? Email <a class="text-link" href="mailto:hello@varpa.dev">hello@varpa.dev</a>.</p>
+      <p class="shop-row"><a class="shop-link" href="https://varpa.gumroad.com">See the shop</a></p>
+    </section>
+
+    <section class="section about" id="about" aria-labelledby="about-heading">
+      <h2 class="cap" id="about-heading">About</h2>
+      <p>Varpa is an independent developer who builds small, practical tools.</p>
+      <p>For custom apps and AI automation, the process is simple: discuss the task, agree on a fixed scope and price, then deliver.</p>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-heading">
+      <h2 class="cap" id="contact-heading">Contact</h2>
+      <a class="cta" href="mailto:hello@varpa.dev?subject=Project%20inquiry">Ask about a fixed-price project</a>
+    </section>
   </main>
 
   <footer>
     <span>Varpa LLC</span>
+    <a href="https://varpa.gumroad.com">Shop</a>
+    <a href="https://x.com/varpadev">@varpadev</a>
+    <a href="/privacy">Privacy</a>
+    <a href="/terms">Terms</a>
     <a href="/work">Work</a>
     <a href="/sprint-calculator">Workflow calculator</a>
     <span class="theme" role="group" aria-label="Color theme">
