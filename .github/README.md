@@ -5,10 +5,14 @@ this repository.
 
 There is no build step. Each page is one HTML file with its styles inline:
 
-- `index.html`: the home page
+- `index.html`: the home page, including products, about, and contact
 - `work.html`: the Work page, at varpa.dev/work
 - `sprint-calculator.html`: the workflow value calculator, at varpa.dev/sprint-calculator
-- `img/`: the screenshots, the logo and the link-preview image
+- `privacy.html`: Privacy, at varpa.dev/privacy
+- `terms.html`: Terms, at varpa.dev/terms
+- `404.html`: the custom not-found page GitHub Pages serves for unknown URLs
+- `robots.txt` and `sitemap.xml`: for search engines
+- `img/`: the screenshots, product thumbnails, the logo and the link-preview image
 - `fonts/`: Archivo, Archivo Black and IBM Plex Mono, served from varpa.dev
 - `favicon.svg`, `favicon.ico`, `apple-touch-icon.png`: the icons
 - `CNAME`: the custom domain

@@ -15,6 +15,7 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="The Varpa logo above the line: Custom applications &amp; AI implementation practice.">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@varpadev">
   <meta name="theme-color" content="#e8eaea" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#131617" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://varpa.dev/work">
@@ -231,6 +232,38 @@
       border-radius: 2px
     }
 
+    .site-nav {
+      width: 100%;
+      padding: .85rem 1.25rem 0;
+      display: flex;
+      justify-content: center;
+    }
+
+    .site-nav nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 0 .15rem;
+      font-family: var(--mono);
+      font-size: .6875rem;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    .site-nav a {
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      padding: 0 .55rem;
+      color: var(--muted);
+    }
+
+    .site-nav a:hover,
+    .site-nav a[aria-current="page"] {
+      color: var(--ink);
+    }
+
     main {
       flex: 1;
       display: flex;
@@ -391,37 +424,38 @@
     .contact {
       display: flex;
       flex-direction: column;
-      gap: .35rem;
+      gap: .7rem;
       align-items: center;
     }
 
-    .email {
-      font-family: var(--mono);
-      font-weight: 500;
-      font-size: clamp(1rem, 3.4vw, 1.25rem);
-      color: var(--accent);
-      border-bottom: 1px solid var(--accent);
-      min-height: 44px;
+    .cta {
       display: inline-flex;
       align-items: center;
-      padding: .35rem 0 .2rem;
-      transition: color .15s ease, border-color .15s ease;
-      overflow-wrap: anywhere;
+      justify-content: center;
+      min-height: 44px;
+      padding: .7rem 1.15rem;
+      background: var(--accent);
+      color: var(--ground);
+      font-weight: 600;
+      font-size: .975rem;
+      line-height: 1.3;
+      text-align: center;
+      border-radius: 2px;
+      max-width: 100%;
     }
 
-    .email:hover {
-      color: var(--ink);
-      border-color: var(--ink)
+    .cta:hover {
+      filter: brightness(1.08);
     }
 
     footer {
       width: 100%;
       margin: 0 auto;
-      padding: 0 1.5rem 1.75rem;
+      padding: .25rem 1.25rem 1.5rem;
       display: flex;
       justify-content: center;
       align-items: center;
-      gap: 1rem;
+      gap: .1rem .7rem;
       flex-wrap: wrap;
       font-family: var(--mono);
       font-size: .6875rem;
@@ -477,6 +511,15 @@
 
 <body>
 
+  <header class="site-nav">
+    <nav aria-label="Primary">
+      <a href="/#products">Products</a>
+      <a href="/work" aria-current="page">Work</a>
+      <a href="/#contact">Contact</a>
+      <a href="https://x.com/varpadev">X</a>
+    </nav>
+  </header>
+
   <main>
     <a class="home" href="/" aria-label="Varpa, home">
       <svg class="mark" viewBox="0 0 220 100" role="img" aria-hidden="true">
@@ -527,12 +570,7 @@
         <p>Browses the photos and videos inside an old iPhone backup, in place.</p>
         <p>Reads the backup without changing it, and marks any date it had to estimate.</p>
       </li>
-      <li>
-        <div class="head"><h2>Claude Usage</h2><span class="where">Mac menu bar</span></div>
-        <p>Shows how much of a Claude plan's 5-hour and weekly limits is used.</p>
-        <p>Reads the figures the Claude app already keeps rather than estimating, and marks a stale reading as a minimum.</p>
-        <p class="aside">Not affiliated with or endorsed by Anthropic.</p>
-      </li>
+      <!-- Hidden until it's relaunched as AI Usage. -->
       <li>
         <div class="head"><h2>QuickThoughts</h2><span class="where">Mac menu bar</span></div>
         <p>Catches an idea from any app with one keystroke, then gets out of the way.</p>
@@ -544,14 +582,17 @@
       </li>
     </ul>
 
-    <div class="contact">
-      <span class="cap">Write</span>
-      <a class="email" href="mailto:hello@varpa.dev?subject=A%20workflow">hello@varpa.dev</a>
+    <div class="contact" id="contact">
+      <a class="cta" href="mailto:hello@varpa.dev?subject=Project%20inquiry">Ask about a fixed-price project</a>
     </div>
   </main>
 
   <footer>
     <span>Varpa LLC</span>
+    <a href="https://varpa.gumroad.com">Shop</a>
+    <a href="https://x.com/varpadev">@varpadev</a>
+    <a href="/privacy">Privacy</a>
+    <a href="/terms">Terms</a>
     <a href="/">Home</a>
     <a href="/sprint-calculator">Workflow calculator</a>
     <span class="theme" role="group" aria-label="Color theme">
