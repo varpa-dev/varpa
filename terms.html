@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Terms · Varpa</title>
-  <meta name="description" content="Plain-language terms for the Varpa site, Gumroad products, refunds, and client projects.">
+  <meta name="description" content="Terms for the Varpa site, Gumroad digital products, licenses, refunds, and custom projects.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://varpa.dev/terms">
   <meta property="og:title" content="Terms · Varpa">
-  <meta property="og:description" content="Plain-language terms for the Varpa site, Gumroad products, refunds, and client projects.">
+  <meta property="og:description" content="Terms for the Varpa site, Gumroad digital products, licenses, refunds, and custom projects.">
   <meta property="og:site_name" content="Varpa">
   <meta property="og:image" content="https://varpa.dev/img/og.png">
   <meta property="og:image:width" content="1200">
@@ -331,18 +331,6 @@
       text-wrap: pretty;
     }
 
-    .draft {
-      width: 100%;
-      max-width: 32rem;
-      margin: 0;
-      padding: .75rem .9rem;
-      border: 1px solid var(--accent-soft);
-      color: var(--muted);
-      font-size: .875rem;
-      text-align: left;
-      text-wrap: pretty;
-    }
-
     .block {
       width: 100%;
       max-width: 32rem;
@@ -459,6 +447,33 @@
       color: var(--ink);
     }
 
+    .updated {
+      margin: 0;
+      font-family: var(--mono);
+      font-size: .75rem;
+      letter-spacing: .04em;
+      color: var(--muted);
+    }
+
+    .block h3 {
+      margin: 1.05rem 0 .45rem;
+      font-family: var(--display);
+      font-size: 1rem;
+      font-weight: 600;
+      letter-spacing: .005em;
+      color: var(--ink);
+    }
+
+    .block ol {
+      margin: 0 0 .7rem;
+      padding-left: 1.15rem;
+    }
+
+    .block code {
+      font-family: var(--mono);
+      font-size: .875em;
+    }
+
     @media (prefers-reduced-motion: reduce) {
       * {
         transition: none !important;
@@ -502,41 +517,101 @@
 
     <header class="intro">
       <h1 class="cap">Terms</h1>
-      <p class="line">Plain-language terms for using this site, buying Varpa products, and hiring Varpa LLC.</p>
+      <p class="line">Terms for using this site, buying Varpa products, and hiring Varpa LLC.</p>
+      <p class="updated">Effective January 1, 2027</p>
     </header>
 
-    <p class="draft">This is a starter draft for the owner to review before relying on it.</p>
-
-    <section class="block" aria-labelledby="site-terms">
-      <h2 class="cap" id="site-terms">This website</h2>
-      <p>varpa.dev is provided by Varpa LLC. You may browse it and use the public pages. Do not misuse the site or try to disrupt it.</p>
+    <section class="block" aria-labelledby="acceptance">
+      <h2 class="cap" id="acceptance">Acceptance</h2>
+      <p>These terms are an agreement between you and Varpa LLC. By using varpa.dev, you agree to the parts of these terms that apply to the site. By buying a Varpa digital product, you agree to the parts that apply to that product. If you do not agree, do not use the site or buy the product.</p>
+      <p>If you buy a product, Gumroad’s terms also apply to checkout, payment, and delivery on Gumroad. Our <a class="text-link" href="/privacy">Privacy Policy</a> explains how we handle personal information.</p>
     </section>
 
-    <section class="block" aria-labelledby="products-terms">
-      <h2 class="cap" id="products-terms">Gumroad purchases</h2>
-      <p>Digital products are sold through Gumroad. When you buy, you also agree to Gumroad’s terms for checkout and delivery. After purchase you may use the product for your own LLC or side business. You may not resell or republish the files.</p>
+    <section class="block" aria-labelledby="who-terms">
+      <h2 class="cap" id="who-terms">Who we are</h2>
+      <p>Varpa LLC is a Minnesota limited liability company. We sell downloadable digital products, including Excel and Google Sheets templates and offline HTML web apps, and we do custom software and AI automation projects. Contact: <a class="text-link" href="mailto:hello@varpa.dev">hello@varpa.dev</a>.</p>
+    </section>
+
+    <section class="block" aria-labelledby="site-terms">
+      <h2 class="cap" id="site-terms">Use of the site</h2>
+      <p>You may browse varpa.dev and use its public pages. You may not misuse the site, try to disrupt it, probe it for vulnerabilities without permission, scrape it in a way that burdens the host, or use it for unlawful purposes.</p>
+      <p>The site is provided as is. We may change or remove pages. Links to other sites, including Gumroad and X, are for convenience. We do not control those sites.</p>
+      <p>The Work page lists separate apps: Layover, Earshot, Attic, and QuickThoughts. These terms cover varpa.dev and Varpa digital products sold through Gumroad. They do not replace any separate terms or privacy policy that apply to those apps.</p>
+    </section>
+
+    <section class="block" aria-labelledby="purchases">
+      <h2 class="cap" id="purchases">Purchases through Gumroad</h2>
+      <p>Varpa digital products are sold through Gumroad at <a class="text-link" href="https://varpa.gumroad.com">varpa.gumroad.com</a>. Gumroad is the merchant of record. Gumroad processes payment, collects and remits applicable sales tax, VAT, and GST, and delivers the download. Payment card data goes to Gumroad, never to Varpa LLC.</p>
+      <p>The price, tax, and checkout flow are shown on Gumroad. After purchase, Gumroad shares order details with us as the seller so we can support the order. Product files are licensed by Varpa LLC, as described below.</p>
+    </section>
+
+    <section class="block" aria-labelledby="license">
+      <h2 class="cap" id="license">Digital-product license</h2>
+      <p>When you buy a product, Varpa LLC grants you a non-exclusive, non-transferable license to download and use that product for your own personal use or for a single business. You may make copies you reasonably need for that use, such as a backup or a working copy in Excel or Google Sheets.</p>
+      <p>You may not resell, redistribute, share, publish, or sublicense the files, or make them available to other people or businesses, except that employees or contractors of that single business may use the product for that business. You may not remove copyright or other notices.</p>
+      <p>Varpa LLC keeps all intellectual property rights in the products, the site, and our branding. Buying a product does not transfer ownership of the files. You own the data you enter into the tools. We do not claim your business records, receipts, mileage logs, or other content you add.</p>
+      <p>The license lasts until it ends. It ends if you materially breach these terms. If it ends, you must stop using the product and delete copies in your possession, except records you are required to keep. Sections that by their nature should survive, including ownership, disclaimers, limitation of liability, and governing law, continue after the license ends.</p>
     </section>
 
     <section class="block" aria-labelledby="refunds-terms">
       <h2 class="cap" id="refunds-terms">Refunds</h2>
-      <p>Refunds for Gumroad purchases are handled through Gumroad, using the process on your receipt or in your Gumroad library. Email <a class="text-link" href="mailto:hello@varpa.dev">hello@varpa.dev</a> if you need help finding that.</p>
-    </section>
-
-    <section class="block" aria-labelledby="work-terms">
-      <h2 class="cap" id="work-terms">Client projects</h2>
-      <p>Custom apps and AI automation are offered at a fixed scope and fixed price agreed before work starts. The written agreement for that project controls the deliverable, timeline, and payment. Project files you share are used to do that work.</p>
+      <p>Digital downloads are final, except where the law requires otherwise or as stated on the product page. To request a refund, email <a class="text-link" href="mailto:hello@varpa.dev">hello@varpa.dev</a> or use Gumroad’s refund process on your receipt or in your Gumroad library.</p>
+      <p>Gumroad handles buyer refund requests, chargebacks, and payment disputes under its own terms. Gumroad may issue a refund where the law or its policies require it, including certain consumer withdrawal rights. Nothing in these terms limits a refund or other remedy that applicable law requires and that cannot be waived.</p>
     </section>
 
     <section class="block" aria-labelledby="advice-terms">
-      <h2 class="cap" id="advice-terms">Records and estimates</h2>
-      <p>The tools provide records and estimates. They are not tax, legal, or accounting advice. You are responsible for how you use the numbers and records in your business.</p>
+      <h2 class="cap" id="advice-terms">Records and estimates, not advice</h2>
+      <p>The tools help you keep records and produce estimates. They are not tax, legal, accounting, or financial advice. They do not create a professional relationship with Varpa LLC.</p>
+      <p>You are responsible for how you use the tools, for the accuracy of what you enter, and for verifying figures with a qualified professional before you rely on them, file taxes, or make a business decision. Tax rates, mileage rates, thresholds, and other figures can change. A rate or category in a product may become out of date. You are responsible for checking current rules that apply to you.</p>
+    </section>
+
+    <section class="block" aria-labelledby="third-party">
+      <h2 class="cap" id="third-party">Third-party services and trademarks</h2>
+      <p>The products are designed to work with services such as Gumroad, Google Sheets, and Microsoft Excel. Those services have their own terms. We are not responsible for their availability, changes, or handling of your data.</p>
+      <p>Gumroad, Google, Google Sheets, Microsoft, and Excel are trademarks of their owners. Varpa LLC is not affiliated with, endorsed by, or sponsored by those companies. Use of those names describes compatibility only.</p>
+    </section>
+
+    <section class="block" aria-labelledby="projects">
+      <h2 class="cap" id="projects">Custom projects</h2>
+      <p>Custom software and AI automation projects are offered at a fixed scope and price. Those projects are governed by a separate written agreement or quote. If that agreement conflicts with these terms, the agreement or quote controls for that project.</p>
+    </section>
+
+    <section class="block" aria-labelledby="warranty">
+      <h2 class="cap" id="warranty">Disclaimer of warranties</h2>
+      <p>To the extent permitted by law, the site and the products are provided “as is” and “as available,” without warranties of any kind, whether express, implied, or statutory, including implied warranties of merchantability, fitness for a particular purpose, title, and non-infringement. We do not warrant that the site or a product will be uninterrupted, error-free, or suitable for your particular tax or business situation.</p>
+      <p>Some places do not allow certain warranty disclaimers. In those places, the disclaimers apply only to the extent the law allows. Nothing in these terms excludes or limits any warranty or right that cannot be excluded or limited under applicable law.</p>
+    </section>
+
+    <section class="block" aria-labelledby="liability">
+      <h2 class="cap" id="liability">Limitation of liability</h2>
+      <p>To the extent permitted by law, Varpa LLC and its owner will not be liable for indirect, incidental, special, consequential, exemplary, or punitive damages, or for lost profits, lost data, or business interruption, arising out of the site, a product, or these terms, even if advised of the possibility.</p>
+      <p>To the extent permitted by law, our total liability for claims arising out of a product or these terms is limited to the amount you paid for that product in the 12 months before the claim. If you have not paid us anything, our total liability for claims arising out of the site is limited to fifty U.S. dollars (US $50).</p>
+      <p>These limits do not apply to liability that cannot be limited under applicable law, including liability for fraud, or for death or personal injury caused by negligence where the law does not allow that limit. Some places do not allow certain limitations of liability, so some of these limits may not apply to you.</p>
+    </section>
+
+    <section class="block" aria-labelledby="indemnity">
+      <h2 class="cap" id="indemnity">Indemnification</h2>
+      <p>To the extent permitted by law, you will indemnify and hold harmless Varpa LLC and its owner from claims, damages, and reasonable costs, including reasonable attorneys’ fees, arising out of your misuse of the site or a product, your breach of the license, or your violation of law, except to the extent caused by our own negligence, fraud, or willful misconduct. This section does not require a consumer to indemnify us where applicable consumer law does not allow it.</p>
+    </section>
+
+    <section class="block" aria-labelledby="law">
+      <h2 class="cap" id="law">Governing law and venue</h2>
+      <p>These terms are governed by the laws of the State of Minnesota, without regard to conflict-of-law rules. Subject to the small-claims carve-out below, the state and federal courts located in Minnesota have exclusive jurisdiction over disputes arising out of these terms, the site, or a product, and you and Varpa LLC consent to that venue.</p>
+      <p>Either party may bring a qualifying claim in small-claims court, including Minnesota Conciliation Court, in a place where that court has jurisdiction. If you are a consumer, mandatory consumer-protection laws of the place where you live still apply to the extent they cannot be waived.</p>
+    </section>
+
+    <section class="block" aria-labelledby="misc">
+      <h2 class="cap" id="misc">Other terms</h2>
+      <p><strong>Severability.</strong> If a provision of these terms is held unenforceable, the rest remains in effect. The unenforceable provision will be enforced to the maximum extent permitted.</p>
+      <p><strong>Entire agreement.</strong> These terms, the Privacy Policy, and any product-page terms that apply to a purchase are the entire agreement between you and Varpa LLC for the site and digital products. A custom project is governed by its separate written agreement or quote, which controls if it conflicts with these terms.</p>
+      <p><strong>No waiver.</strong> If we do not enforce a provision, that is not a waiver of our right to enforce it later.</p>
+      <p><strong>Changes.</strong> We may update these terms. The effective date at the top will change when we do. The terms in effect when you buy a product apply to that purchase, unless a change is required by law. Continued use of the site after an update means you accept the revised site terms, to the extent the law allows.</p>
     </section>
 
     <section class="block" aria-labelledby="contact-terms">
       <h2 class="cap" id="contact-terms">Contact</h2>
       <p>Questions about these terms: <a class="text-link" href="mailto:hello@varpa.dev">hello@varpa.dev</a>.</p>
     </section>
-
   </main>
 
   <footer>

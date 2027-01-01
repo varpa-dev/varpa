@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy · Varpa</title>
-  <meta name="description" content="How Varpa LLC handles website visits, Gumroad orders, refunds, and client project data.">
+  <meta name="description" content="How Varpa LLC handles website visits, emails, Gumroad orders, and client project information.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://varpa.dev/privacy">
   <meta property="og:title" content="Privacy · Varpa">
-  <meta property="og:description" content="How Varpa LLC handles website visits, Gumroad orders, refunds, and client project data.">
+  <meta property="og:description" content="How Varpa LLC handles website visits, emails, Gumroad orders, and client project information.">
   <meta property="og:site_name" content="Varpa">
   <meta property="og:image" content="https://varpa.dev/img/og.png">
   <meta property="og:image:width" content="1200">
@@ -331,18 +331,6 @@
       text-wrap: pretty;
     }
 
-    .draft {
-      width: 100%;
-      max-width: 32rem;
-      margin: 0;
-      padding: .75rem .9rem;
-      border: 1px solid var(--accent-soft);
-      color: var(--muted);
-      font-size: .875rem;
-      text-align: left;
-      text-wrap: pretty;
-    }
-
     .block {
       width: 100%;
       max-width: 32rem;
@@ -459,6 +447,33 @@
       color: var(--ink);
     }
 
+    .updated {
+      margin: 0;
+      font-family: var(--mono);
+      font-size: .75rem;
+      letter-spacing: .04em;
+      color: var(--muted);
+    }
+
+    .block h3 {
+      margin: 1.05rem 0 .45rem;
+      font-family: var(--display);
+      font-size: 1rem;
+      font-weight: 600;
+      letter-spacing: .005em;
+      color: var(--ink);
+    }
+
+    .block ol {
+      margin: 0 0 .7rem;
+      padding-left: 1.15rem;
+    }
+
+    .block code {
+      font-family: var(--mono);
+      font-size: .875em;
+    }
+
     @media (prefers-reduced-motion: reduce) {
       * {
         transition: none !important;
@@ -502,43 +517,127 @@
 
     <header class="intro">
       <h1 class="cap">Privacy</h1>
-      <p class="line">How Varpa LLC handles information from this site, Gumroad orders, and client projects.</p>
+      <p class="line">How Varpa LLC handles information from this site, emails, Gumroad orders, and client projects.</p>
+      <p class="updated">Effective January 1, 2027</p>
     </header>
 
-    <p class="draft">This is a starter draft for the owner to review before relying on it.</p>
-
-    <section class="block" aria-labelledby="site">
-      <h2 class="cap" id="site">This website</h2>
-      <p>varpa.dev is a simple static site. It does not run ads or analytics. If you pick Light, Dark, or System, that choice is stored in your browser and is not sent to Varpa LLC.</p>
+    <section class="block" aria-labelledby="who">
+      <h2 class="cap" id="who">Who we are</h2>
+      <p>Varpa LLC is a Minnesota limited liability company. We sell downloadable digital products and do custom software and AI automation work. This policy explains how we handle personal information. For the information described here, Varpa LLC decides why and how it is used. In privacy-law terms, we are the controller.</p>
+      <p>Contact: <a class="text-link" href="mailto:hello@varpa.dev">hello@varpa.dev</a>. On X: <a class="text-link" href="https://x.com/varpadev">@varpadev</a>.</p>
     </section>
 
-    <section class="block" aria-labelledby="gumroad">
-      <h2 class="cap" id="gumroad">Gumroad purchases</h2>
-      <p>Products sold on <a class="text-link" href="https://varpa.gumroad.com">varpa.gumroad.com</a> are bought through Gumroad. Gumroad processes payment and delivers the download. Gumroad’s own privacy policy covers the checkout.</p>
-      <p>As the seller, Varpa LLC receives the order details Gumroad shares with sellers, such as your email address and what you bought, so we can deliver the product and help with an order.</p>
+    <section class="block" aria-labelledby="scope">
+      <h2 class="cap" id="scope">What this policy covers</h2>
+      <p>This policy covers varpa.dev, messages you send us, order details Gumroad shares with us as the seller, and information you share about a custom project.</p>
+      <p>It does not cover Gumroad’s checkout, accounts, or payment processing. Those are covered by <a class="text-link" href="https://gumroad.com/privacy">Gumroad’s privacy policy</a>. It also does not cover other sites we link to, including X.</p>
+      <p>The Work page lists separate apps: Layover, Earshot, Attic, and QuickThoughts. This policy is about the website and Varpa LLC’s business records. It does not describe how those apps handle data. If an app has its own privacy policy, that policy controls for the app.</p>
     </section>
 
-    <section class="block" aria-labelledby="refunds">
-      <h2 class="cap" id="refunds">Refunds</h2>
-      <p>Refunds for Gumroad purchases are handled through Gumroad. Start a refund from your Gumroad receipt or library, or email <a class="text-link" href="mailto:hello@varpa.dev">hello@varpa.dev</a> and we will point you to the right place.</p>
+    <section class="block" aria-labelledby="collect">
+      <h2 class="cap" id="collect">What we collect</h2>
+      <h3>This website</h3>
+      <p>varpa.dev is a static site. We do not run ads or analytics. The site does not set cookies, and it does not load third-party fonts, embeds, or tracking scripts. Fonts and images are served from varpa.dev.</p>
+      <p>If you choose Light, Dark, or System, that choice is stored in your browser’s local storage under the name <code>varpa-theme</code>. It stays on your device. It is not sent to Varpa LLC.</p>
+      <p>The workflow calculator at <a class="text-link" href="/sprint-calculator">/sprint-calculator</a> runs in your browser. The numbers you type are not sent to us.</p>
+      <h3>Hosting logs</h3>
+      <p>The site is hosted on GitHub Pages. GitHub states that when a GitHub Pages site is visited, the visitor’s IP address is logged and stored for security purposes, whether or not the visitor is signed in to GitHub. A request of this kind also ordinarily includes the page requested, the date and time, the referring page, and browser information. We do not receive those logs. GitHub’s practices are described in the <a class="text-link" href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+      <h3>Email and messages</h3>
+      <p>If you email <a class="text-link" href="mailto:hello@varpa.dev">hello@varpa.dev</a>, we receive your email address, the contents of the message, and any files you attach. If you message <a class="text-link" href="https://x.com/varpadev">@varpadev</a> on X, we receive what you send there. X handles messages on its platform under its own policy.</p>
+      <h3>Gumroad purchases</h3>
+      <p>Products are sold through Gumroad at <a class="text-link" href="https://varpa.gumroad.com">varpa.gumroad.com</a>. Gumroad is the merchant of record. Gumroad and its payment processors handle checkout. Payment card data goes to Gumroad, never to Varpa LLC. We do not receive your full card number or the name on your card.</p>
+      <p>As the seller, we receive the order details Gumroad shares with sellers so we can deliver the product and help with an order. That typically includes your email address, your name if you entered one, the product, the purchase date, the amount, and similar order details such as country. Gumroad’s help pages say creators do not see credit card information. If you ask for a refund or a payment dispute is opened, Gumroad may share information about that request with us.</p>
+      <h3>Client projects</h3>
+      <p>If you contact us about custom software or AI automation, we receive what you choose to share, such as your name, email address, project notes, and files.</p>
+      <p>Please do not send Social Security numbers, full payment card numbers, or similar sensitive data unless we have agreed that a project needs it and how it will be handled.</p>
     </section>
 
-    <section class="block" aria-labelledby="clients">
-      <h2 class="cap" id="clients">Client project data</h2>
-      <p>If you hire Varpa LLC for a custom app or automation, we use the information you share — such as email, project notes, and files — only to discuss the task, agree on a fixed scope and price, and deliver the work.</p>
-      <p>We do not sell client project data. We keep project materials only as long as needed for the work and ordinary business records, unless we agree otherwise in writing. We do not use client files to train public models.</p>
+    <section class="block" aria-labelledby="use">
+      <h2 class="cap" id="use">How we use information</h2>
+      <p>We use personal information to:</p>
+      <ul>
+        <li>operate and secure the website</li>
+        <li>answer email and project inquiries</li>
+        <li>deliver products and support orders</li>
+        <li>discuss and perform custom work</li>
+        <li>keep business, tax, and accounting records</li>
+        <li>enforce our <a class="text-link" href="/terms">Terms</a> and protect our rights</li>
+        <li>comply with law</li>
+      </ul>
+      <p>We do not use personal information for automated decisions that produce legal or similarly significant effects.</p>
     </section>
 
-    <section class="block" aria-labelledby="advice">
-      <h2 class="cap" id="advice">Records and estimates</h2>
-      <p>The tools provide records and estimates. They are not tax, legal, or accounting advice.</p>
+    <section class="block" aria-labelledby="bases">
+      <h2 class="cap" id="bases">Legal bases for EEA and UK visitors</h2>
+      <p>If you are in the European Economic Area or the United Kingdom, we rely on these legal bases:</p>
+      <ul>
+        <li><strong>Contract</strong>, to provide a product or project you asked for, or to take steps at your request before a contract.</li>
+        <li><strong>Legitimate interests</strong>, to run a simple website, answer inquiries, keep ordinary business records, and protect against misuse, where those interests are not overridden by your rights.</li>
+        <li><strong>Legal obligation</strong>, to keep records the law requires.</li>
+        <li><strong>Consent</strong>, where we ask for it. You may withdraw consent at any time. Withdrawal does not affect processing that already happened.</li>
+      </ul>
+    </section>
+
+    <section class="block" aria-labelledby="sharing">
+      <h2 class="cap" id="sharing">Processors and sharing</h2>
+      <p>We do not sell personal information. We do not share it for targeted advertising.</p>
+      <p>We share information only as needed with:</p>
+      <ul>
+        <li><strong>Gumroad</strong>, which sells the products as merchant of record, processes payment, collects and remits sales tax, VAT, and GST, delivers downloads, and handles first-line refunds, chargebacks, and payment disputes.</li>
+        <li><strong>GitHub</strong>, which hosts varpa.dev and logs visitor IP addresses for security.</li>
+        <li><strong>Our email provider</strong>, which delivers messages to and from hello@varpa.dev.</li>
+        <li>professional advisers, if we need advice</li>
+        <li>authorities, if the law requires it</li>
+        <li>a successor, if the business is sold or reorganized, subject to this policy or notice to you</li>
+      </ul>
+      <p>When you use Gumroad, GitHub, X, Google Sheets, or Microsoft Excel, those companies process information under their own policies. If you upload a spreadsheet to Google Sheets, Google’s terms and privacy policy apply to that copy.</p>
+    </section>
+
+    <section class="block" aria-labelledby="retention">
+      <h2 class="cap" id="retention">Retention</h2>
+      <p>We keep personal information only as long as needed for the purpose we collected it, including order support, project delivery, dispute handling, and legal, tax, and accounting obligations. We keep email while we need it to respond and for ordinary business records. After that, we delete it or keep it only as the law requires.</p>
+      <p>The theme choice stays in your browser until you clear it. We do not control how long GitHub or Gumroad keep their own logs and records.</p>
+    </section>
+
+    <section class="block" aria-labelledby="security">
+      <h2 class="cap" id="security">Security</h2>
+      <p>We use reasonable measures appropriate to a small business, including HTTPS on this site. No method of transmission or storage is completely secure.</p>
+    </section>
+
+    <section class="block" aria-labelledby="transfers">
+      <h2 class="cap" id="transfers">International transfers</h2>
+      <p>Varpa LLC is based in the United States. If you contact us from the European Economic Area, the United Kingdom, or another country, your information may be processed in the United States and in other countries where our providers operate. Those providers describe their transfer safeguards in their own policies.</p>
+    </section>
+
+    <section class="block" aria-labelledby="rights">
+      <h2 class="cap" id="rights">Your rights and how to make a request</h2>
+      <p>Depending on where you live, you may have the right to ask whether we hold personal information about you, to access it, to correct it, to delete it, to receive a copy, to object to or restrict certain uses, and to withdraw consent.</p>
+      <p>To make a request, email <a class="text-link" href="mailto:hello@varpa.dev">hello@varpa.dev</a>. Please say what you want us to do. We may need to verify your identity. Where the law allows, you may use an authorized agent. We will not discriminate against you for making a privacy request.</p>
+      <p>We aim to respond within 45 days, or sooner if the law requires. If we need more time, we will tell you why. If we refuse a request, you may appeal by replying to our decision.</p>
+      <p>If you are in the EEA or UK, you may also complain to your local data protection authority. If you are in Minnesota, you may contact the Minnesota Attorney General.</p>
+      <h3>United States state privacy rights</h3>
+      <p>Several states, including California, give residents privacy rights when a business meets that law’s thresholds. Those laws generally apply only above stated revenue or volume levels. For example, as of January 1, 2027, the California Consumer Privacy Act’s inflation-adjusted revenue threshold is $28,488,750 in annual gross revenue, and it also has volume tests. Other states use their own tests.</p>
+      <p>The Minnesota Consumer Data Privacy Act generally applies to a business that conducts business in Minnesota or targets Minnesota residents and that, in a calendar year, controls or processes personal data of 100,000 or more consumers (excluding data used only to complete a payment), or that derives more than 25 percent of gross revenue from selling personal data and handles data of 25,000 or more consumers. Small businesses as defined by the U.S. Small Business Administration are generally exempt from most of the Act, except that they may not sell sensitive data without consent. We do not sell personal information. Whether or not a state law requires it, we will consider reasonable privacy requests sent to hello@varpa.dev.</p>
+      <h3>EEA and UK rights</h3>
+      <p>If you are in the EEA or UK, you also have the rights of access, correction, deletion, restriction, portability, and objection described above, and the right to lodge a complaint with a supervisory authority.</p>
+    </section>
+
+    <section class="block" aria-labelledby="children">
+      <h2 class="cap" id="children">Children</h2>
+      <p>The site and products are meant for adults running a business or side business. They are not directed to children under 13, and we do not knowingly collect personal information from children under 13. We do not knowingly sell personal information of anyone under 16, or use it for targeted advertising. If you believe a child has sent us personal information, email <a class="text-link" href="mailto:hello@varpa.dev">hello@varpa.dev</a> and we will delete it.</p>
+    </section>
+
+    <section class="block" aria-labelledby="changes">
+      <h2 class="cap" id="changes">Changes</h2>
+      <p>We may update this policy. The effective date at the top will change when we do. If a change is material, we will post the updated policy on this page.</p>
     </section>
 
     <section class="block" aria-labelledby="contact-privacy">
       <h2 class="cap" id="contact-privacy">Contact</h2>
-      <p>Questions about privacy: <a class="text-link" href="mailto:hello@varpa.dev">hello@varpa.dev</a>.</p>
+      <p>Varpa LLC, Minnesota<br>
+      Email: <a class="text-link" href="mailto:hello@varpa.dev">hello@varpa.dev</a><br>
+      X: <a class="text-link" href="https://x.com/varpadev">@varpadev</a></p>
     </section>
-
   </main>
 
   <footer>
